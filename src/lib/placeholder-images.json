@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "book-cover-1",
+      "description": "Abstract book cover",
+      "imageUrl": "https://images.unsplash.com/photo-1641154748135-8032a61a3f80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxib29rJTIwY292ZXJ8ZW58MHx8fHwxNzY2MzgwMjg2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "book cover"
+    },
+    {
+      "id": "book-cover-2",
+      "description": "Classic literature book cover",
+      "imageUrl": "https://images.unsplash.com/photo-1534289855405-ab820a118fc1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2aW50YWdlJTIwYm9va3xlbnwwfHx8fDE3NjY0OTUzMDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vintage book"
+    },
+    {
+      "id": "book-cover-3",
+      "description": "Sci-fi book cover with planet",
+      "imageUrl": "https://images.unsplash.com/photo-1560507074-b9eb43faab00?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwbGFuZXQlMjBzcGFjZXxlbnwwfHx8fDE3NjY0OTUzMTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "planet space"
+    },
+    {
+      "id": "book-cover-4",
+      "description": "Dystopian novel book cover",
+      "imageUrl": "https://images.unsplash.com/photo-1567095751004-aa51a2690368?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMGRhcmt8ZW58MHx8fHwxNzY2NDY5OTEwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract dark"
+    },
+    {
+      "id": "book-cover-5",
+      "description": "Fantasy book cover",
+      "imageUrl": "https://images.unsplash.com/photo-1548445929-4f60a497f851?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmYW50YXN5JTIwbGFuZHNjYXBlfGVufDB8fHx8MTc2NjQwODA3MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fantasy landscape"
+    },
+    {
+      "id": "book-cover-6",
+      "description": "Non-fiction history book cover",
+      "imageUrl": "https://images.unsplash.com/photo-1763225271111-dd9363584249?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxoaXN0b3J5JTIwbWFudXNjcmlwdHxlbnwwfHx8fDE3NjY0OTUzMDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "history manuscript"
+    },
+    {
+      "id": "book-cover-7",
+      "description": "Thriller mystery book cover",
+      "imageUrl": "https://images.unsplash.com/photo-1738597222667-c5c45417bdbc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxteXN0ZXJ5JTIwc3VzcGVuc2V8ZW58MHx8fHwxNzY2NDk1MzEwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mystery suspense"
+    },
+    {
+      "id": "book-cover-8",
+      "description": "Biography memoir book cover",
+      "imageUrl": "https://images.unsplash.com/photo-1525599428495-0441bd5c67de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwb3J0cmFpdCUyMHBlcnNvbnxlbnwwfHx8fDE3NjY0MDExNjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "portrait person"
+    },
+    {
+      "id": "book-cover-9",
+      "description": "Generic book cover 9",
+      "imageUrl": "https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGRlc2lnbnxlbnwwfHx8fDE3NjY0NTAyOTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract design"
+    },
+    {
+      "id": "book-cover-10",
+      "description": "Generic book cover 10",
+      "imageUrl": "https://images.unsplash.com/photo-1550895030-823330fc2551?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwYXR0ZXJuJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3NjY0OTUzMDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pattern background"
+    }
+  ]
 }
